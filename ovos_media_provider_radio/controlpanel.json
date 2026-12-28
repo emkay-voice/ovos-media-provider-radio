@@ -101,7 +101,9 @@
     "ovos-radio-provider-freie-radios",
     "ovos-radio-provider-err",
     "ovos-radio-provider-rtbf",
-    "ovos-radio-provider-rts"
+    "ovos-radio-provider-rts",
+    "ovos-radio-provider-vatican",
+    "ovos-radio-provider-romania"
    ],
    "label": "radio.get"
   },

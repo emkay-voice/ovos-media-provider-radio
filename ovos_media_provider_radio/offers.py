@@ -34,6 +34,8 @@ PROVIDERS = {
     "ovos-radio-provider-err": ("ERR", ("EE",), "Vikerraadio, Raadio 2, Klassikaraadio"),
     "ovos-radio-provider-rtbf": ("RTBF", ("BE",), "La Première, VivaCité, Musiq3, Classic 21, Tipik"),
     "ovos-radio-provider-rts": ("RTS", ("CH",), "RTS Première, Espace 2, Couleur 3, Option Musique"),
+    "ovos-radio-provider-vatican": ("Vatican Radio", ("VA", "IT"), "Radio Vaticana, Vatican News"),
+    "ovos-radio-provider-romania": ("Radio România", ("RO",), "Actualități, Cultural, Muzical, Antena Satelor"),
 }
 
 

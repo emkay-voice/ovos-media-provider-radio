@@ -38,6 +38,8 @@ its terms first, and you judge yourself whether it is all right for you.
 | [ovos-radio-provider-err](https://github.com/emkay-voice/ovos-radio-provider-err) | ERR, Estonia: Vikerraadio, Raadio 2, Klassikaraadio, Raadio 4 and Raadio Tallinn | you turn it on yourself |
 | [ovos-radio-provider-rtbf](https://github.com/emkay-voice/ovos-radio-provider-rtbf) | RTBF, Belgium: La Première, VivaCité, Musiq3, Classic 21 and Tipik | you turn it on yourself |
 | [ovos-radio-provider-rts](https://github.com/emkay-voice/ovos-radio-provider-rts) | RTS, Switzerland: RTS Première, Espace 2, Couleur 3 and Option Musique, today only | you turn it on yourself |
+| [ovos-radio-provider-vatican](https://github.com/emkay-voice/ovos-radio-provider-vatican) | Vatican Radio in fourteen languages | you turn it on yourself |
+| [ovos-radio-provider-romania](https://github.com/emkay-voice/ovos-radio-provider-romania) | Radio România: Actualități with its programmes, Cultural, Muzical, Antena Satelor and more without | you turn it on yourself |
 | [ovos-radio-provider-kexp](https://github.com/emkay-voice/ovos-radio-provider-kexp) | KEXP, Seattle | you turn it on yourself |
 
 The control panel offers the ones for your country that you don't have, and ovos-skill-radio, each with a button that fetches it
@@ -107,7 +109,9 @@ Make the file if it isn't there. If it is, add your line inside its `{ }` and ke
 [freie-radios](https://github.com/emkay-voice/ovos-radio-provider-freie-radios#without-the-control-panel),
 [err](https://github.com/emkay-voice/ovos-radio-provider-err#without-the-control-panel),
 [rtbf](https://github.com/emkay-voice/ovos-radio-provider-rtbf#without-the-control-panel),
-[rts](https://github.com/emkay-voice/ovos-radio-provider-rts#without-the-control-panel) and
+[rts](https://github.com/emkay-voice/ovos-radio-provider-rts#without-the-control-panel),
+[vatican](https://github.com/emkay-voice/ovos-radio-provider-vatican#without-the-control-panel),
+[romania](https://github.com/emkay-voice/ovos-radio-provider-romania#without-the-control-panel) and
 [kexp](https://github.com/emkay-voice/ovos-radio-provider-kexp#without-the-control-panel). One without terms is on when it is
 installed: write its name in `off` to turn it off.
 
