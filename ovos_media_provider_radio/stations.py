@@ -50,6 +50,11 @@ def installed_providers():
     return {e.name: e for e in entry_points(group=ENTRY_POINT)}
 
 
+def sent(recording):
+    """The date it was sent, or None."""
+    return recording.day or (datetime.date.fromtimestamp(recording.start) if recording.start else None)
+
+
 def words(name, lang):
     """The lines of a file in that language, or in English."""
     lang = lang.lower()
@@ -74,6 +79,8 @@ class Stations:
         self.load_providers()
 
     # -- what the user has chosen ------------------------------------------------------------
+
+    missed = None                                # see recording()
 
     def reread(self):
         """The file may have been changed by the user, or by another process."""
@@ -219,17 +226,22 @@ class Stations:
         return self.recording(programme, lang, day) if day else ("", None)
 
     def recording(self, programme, lang, day=None):
-        """(who has it, the latest edition, or the one from that day), or ("", None)."""
+        """(who has it, the latest edition, or the one from that day), or ("", None). Is there none from that day, `missed`
+        is (the programme, the day, the day of the nearest one)."""
+        self.missed = None
         for name, provider in self.providers.items():
             if self.is_on(name) and not self.local_only:
                 try:
-                    found = provider.recordings(programme, lang)
+                    found = [p for p in provider.recordings(programme, lang, day) if own.good(p.url)]
                 except Exception as e:  # noqa: BLE001
                     LOG.warning(f"radio: no recordings from {name}: {e}")
                     continue
-                p = next((p for p in found if own.good(p.url) and (not day or p.start and datetime.date.fromtimestamp(p.start) == day)), None)
+                p = next((p for p in found if not day or sent(p) == day), None)
                 if p:
                     return provider.title or name, p
+                dated = [p for p in found if sent(p)]
+                if day and dated:
+                    self.missed = (programme, day, sent(min(dated, key=lambda p: abs(sent(p) - day))))
         return "", None
 
 

@@ -10,6 +10,7 @@ one with something to accept says it in `terms`, and is off until the user has t
 
 Nothing here knows about OpenVoiceOS or the screen. Times are seconds since 1970.
 """
+import datetime
 import html
 import re
 from dataclasses import dataclass, field
@@ -39,6 +40,7 @@ class Programme:
     end: Optional[int] = None     # not known: None
     about: str = ""               # a sentence or two
     url: str = ""                 # a recording of it (recordings())
+    day: Optional[datetime.date] = None    # a recording: the date where the station is, when it was sent. None: the date here
 
 
 class RadioProvider:
@@ -91,9 +93,11 @@ class RadioProvider:
         names = {key(n): n for n in self.known("")}
         return {s: names[key(n)] for s, n in stations.items() if key(n) in names}
 
-    def recordings(self, words: str, lang: str) -> List[Programme]:
+    def recordings(self, words: str, lang: str, day: Optional[datetime.date] = None) -> List[Programme]:
         """The recordings of a programme by its name, the newest first, that may be played (`url`): "play the latest …",
-        "play … from the 26th of December". `start` is when it was sent; 0 when that isn't known."""
+        "play … from the 26th of December". `start` is when it was sent; 0 when that isn't known.
+        `day`: that is the one asked for. It may be left alone, or be used to ask the source for less: the ones of that day,
+        or else the nearest."""
         return []
 
     def shutdown(self):

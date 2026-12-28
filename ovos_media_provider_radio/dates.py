@@ -20,6 +20,7 @@
     months             from January
     from               what stands between the programme and the day
     small              little words in a date that mean nothing here ("the", "of")
+    said               how a day is told, {day} and {month}
     first              what a day before the programme can be called ("yesterday's Genstart")
 """
 import datetime
@@ -86,6 +87,11 @@ def split(said, says, today):
         if day and number:
             return " ".join(tail), day
     return said, None
+
+
+def say(day, says, today):
+    """"the 26th of December" as it is said, with the year when it isn't this one."""
+    return says["said"].format(day=day.day, month=says["months"][day.month - 1]) + (f" {day.year}" if day.year != today.year else "")
 
 
 def _bare(words, says):

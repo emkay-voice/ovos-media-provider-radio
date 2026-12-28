@@ -19,7 +19,6 @@ latest episode of …" and "play … from yesterday". The stations come from sma
 file is the only place that speaks mediavocab: a station is a Work (RADIO), and its address a Release that goes on and on
 (StreamMode.CONTINUOUS); a recording is a PODCAST, ON_DEMAND.
 """
-import datetime
 import threading
 from typing import ClassVar
 
@@ -30,7 +29,7 @@ from ovos_utils.log import LOG
 from . import own
 from .once import NAME, one_of_each, remember
 from .panel import Panel
-from .stations import here
+from .stations import here, sent
 
 RECORDINGS = "radio-recordings"
 #: seconds before OVOS' messagebus is given up
@@ -101,6 +100,8 @@ class RecordingsMediaProvider(RadioMediaProvider):
         phrase = self._asked(signals, supported_playback_types)
         by, p = self.stations.latest(phrase, lang) if phrase else ("", None)
         if not p:
+            if phrase and self.stations.missed and _panel:
+                _panel.missed(*self.stations.missed, lang, session_id)
             return []
-        by += f", {datetime.date.fromtimestamp(p.start)}" if p.start else ""
+        by += f", {sent(p)}" if sent(p) else ""
         return [_release(RECORDINGS, MediaType.PODCAST, StreamMode.ON_DEMAND, p.title, by, p.url, 1.0)]

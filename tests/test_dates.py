@@ -1,6 +1,5 @@
 """The day in "Genstart from the 26th of December", in every language."""
 import datetime
-import json
 
 from conftest import LANGS, find, load
 from ovos_broadcast_guide import norm
@@ -49,8 +48,19 @@ def test_years_and_what_is_no_day():
 
 
 def test_play_the_one_from_a_day(radio):
-    day = datetime.date.today() - datetime.timedelta(14)
+    today = datetime.date.today()
+    day = today - datetime.timedelta(14)
     r, = find(radio, f"the good hour from {day.day} {day:%B} {day.year}".lower(), recordings=True)
     assert (r.work.title, r.uri) == ("The good hour: 2 weeks ago", "https://radio.example.org/rec2.mp3") and r.work.extra["artist"] == f"Public, {day}"
+    told = []
+    radio.bus.on("ovos.radio.missed", lambda m: told.append(m.data))
     assert not find(radio, "the good hour from yesterday", recordings=True)          # nothing was sent, so nothing else is played
-    assert json.dumps(r.work.extra)
+    assert not find(radio, "nobody knows from yesterday", recordings=True) and len(told) == 1
+    assert told[0]["title"] == "the good hour" and told[0]["nearest"].startswith(f"{today - datetime.timedelta(7):%B} ".lower())
+
+
+def test_a_day_is_said():
+    for lang in LANGS:
+        says = load(stations.LOCALE / lang / "dates.json")
+        for day in (XMAS, datetime.date(2024, 1, 24)):
+            assert split(f"genstart {(says['from'] or [''])[0]} {dates.say(day, says, TODAY)}" if lang != "eu-ES" else f"{dates.say(day, says, TODAY)} genstart", lang)[1] == day, lang

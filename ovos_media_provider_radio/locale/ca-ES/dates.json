@@ -78,5 +78,6 @@
  "joined": {
   "dahir": "de ahir",
   "davui": "de avui"
- }
+ },
+ "said": "{day} de {month}"
 }

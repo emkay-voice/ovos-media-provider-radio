@@ -8,6 +8,13 @@ emits:
     when: there are other stations than before, or other settings – ovos-skill-radio learns the names, and asks for the programmes
   ovos.radio.now:
     when: the control panel shows the stations and ovos-skill-radio is here – asks it what is on them
+  ovos.radio.missed:
+    when: '"play Genstart from the 26th of December", and there is none from that day – ovos-skill-radio tells which is nearest'
+    data:
+      title: the programme, as it was said
+      day: the day asked for, as it is said
+      nearest: the day of the nearest one
+      session: who asked
   ovos.radio.rooms.get:
     when: it starts – asks ovos-skill-radio, if there is one, for the rooms
   ovos.local_only.status:

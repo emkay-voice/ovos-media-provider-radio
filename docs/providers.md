@@ -50,7 +50,7 @@ class VillageProvider(RadioProvider):
   and else shows the first letter. Only https, and only when the source lets others show it.
 - **`steady = True`** when the source changes once or twice a day: then it is asked once a day.
 - **`recordings()`** is for sources whose recordings may be played by others, for instance a podcast feed: the newest first, and `start` when
-  each was sent, so one can ask for "Genstart from the 26th of December".
+  each was sent, so one can ask for "Genstart from the 26th of December". Is the station in another time zone, set `day` to its own date.
 - **"Play …" is not your business.** Your stations and recordings are given to OpenVoiceOS' media player, found by `name` and `says`. A provider
   needs to know nothing of OCP or mediavocab.
 - **The programmes** are for [ovos-skill-radio](https://github.com/emkay-voice/ovos-skill-radio), which asks for them.

@@ -41,7 +41,7 @@ def make_providers():
                     Station("p4", "P4 København", "The Public", "https://radio.example.org/p4.mp3", ["p4"], main=False),
                     Station("bad", "Bad", "")]
 
-        def recordings(self, words, lang):
+        def recordings(self, words, lang, day=None):
             now = int(time.time())
             return [Programme(now - 7 * 86400 * i, f"The good hour: {i} weeks ago", url=f"https://radio.example.org/rec{i}.mp3") for i in range(1, 60)
                     ] if words == "the good hour" else []

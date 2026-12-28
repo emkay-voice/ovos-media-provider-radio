@@ -77,5 +77,6 @@
  ],
  "first": [
   "yesterdays"
- ]
+ ],
+ "said": "{month} {day}"
 }

@@ -85,5 +85,6 @@
  ],
  "first": [
   "gårsdagens"
- ]
+ ],
+ "said": "{day}. {month}"
 }

@@ -13,6 +13,8 @@
 # limitations under the License.
 
 """The page in the control panel (controlpanel.json), and what else is asked for on the bus."""
+import datetime
+import json
 import re
 import threading
 
@@ -23,10 +25,10 @@ from ovos_spec_tools import standardize_lang
 from ovos_utils.log import LOG
 from ovos_utils.ocp import MediaEntry, MediaType, PlaybackType
 
-from . import offers, own
+from . import dates, offers, own
 from .once import NAME
 from .provider import fetch
-from .stations import OWN, texts
+from .stations import OWN, texts, words
 
 BUS = "ovos.radio."
 #: letters before it searches, how many it finds, and how many a provider's stations are suggested
@@ -69,6 +71,13 @@ class Panel:
 
     def _reply(self, message, **data):
         self.bus.emit(message.response(data))
+
+    def missed(self, programme, day, nearest, lang, session):
+        """There is a programme of that name, but none from that day. The media player only says that it can't; ovos-skill-radio
+        tells why, if nobody else had it either."""
+        says, today = json.loads("\n".join(words("dates.json", lang))), datetime.date.today()
+        self.bus.emit(Message(BUS + "missed", {"title": programme, "day": dates.say(day, says, today), "nearest": dates.say(nearest, says, today),
+                                               "session": session or "default"}))
 
     def _changed(self):
         """There are other stations than before: ovos-skill-radio learns their names."""

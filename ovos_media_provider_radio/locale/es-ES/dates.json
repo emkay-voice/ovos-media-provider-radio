@@ -74,5 +74,6 @@
   "de",
   "del"
  ],
- "first": []
+ "first": [],
+ "said": "{day} de {month}"
 }

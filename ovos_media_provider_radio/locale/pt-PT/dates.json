@@ -88,5 +88,6 @@
   "da",
   "dia"
  ],
- "first": []
+ "first": [],
+ "said": "{day} de {month}"
 }

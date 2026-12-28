@@ -78,5 +78,6 @@
  "joined": {
   "dhier": "de hier",
   "daujourdhui": "de aujourdhui"
- }
+ },
+ "said": "{day} {month}"
 }

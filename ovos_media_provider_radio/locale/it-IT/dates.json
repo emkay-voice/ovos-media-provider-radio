@@ -77,5 +77,6 @@
   "del",
   "di"
  ],
- "first": []
+ "first": [],
+ "said": "{day} {month}"
 }
