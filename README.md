@@ -34,7 +34,7 @@ its terms first, and you judge yourself whether it is all right for you.
 | [ovos-radio-provider-camara](https://github.com/emkay-voice/ovos-radio-provider-camara) | Rádio Câmara, the radio of Brazil's Chamber of Deputies | you turn it on yourself |
 | [ovos-radio-provider-fro](https://github.com/emkay-voice/ovos-radio-provider-fro) | Radio FRO, the free radio of Linz, Austria | you turn it on yourself |
 | [ovos-radio-provider-abc](https://github.com/emkay-voice/ovos-radio-provider-abc) | ABC, Australia: Radio National, triple j, Classic, NewsRadio and the local stations | you turn it on yourself |
-| [ovos-radio-provider-freie-radios](https://github.com/emkay-voice/ovos-radio-provider-freie-radios) | Free radios in Austria: Radio AGORA, CR 94.4, Radio Helsinki (Graz) | you turn it on yourself |
+| [ovos-radio-provider-freie-radios](https://github.com/emkay-voice/ovos-radio-provider-freie-radios) | Free radios in Austria: Radio AGORA, CR 94.4, Radio Helsinki (Graz), FREIRAD | you turn it on yourself |
 | [ovos-radio-provider-err](https://github.com/emkay-voice/ovos-radio-provider-err) | ERR, Estonia: Vikerraadio, Raadio 2, Klassikaraadio, Raadio 4 and Raadio Tallinn | you turn it on yourself |
 | [ovos-radio-provider-kexp](https://github.com/emkay-voice/ovos-radio-provider-kexp) | KEXP, Seattle | you turn it on yourself |
 
