@@ -8,5 +8,9 @@
  "no_browser": "Un navegador no puede leer la programación de esta fuente. Las emisoras suenan, pero la programación necesita un Emkay Home.",
  "own": "Añadida por ti",
  "programmes": "con programación",
- "chosen": "elegida"
+ "chosen": "elegida",
+ "offer": "{what}. Tiene sus propias condiciones. Las verás cuando esté instalado, y estará apagado hasta que las aceptes.",
+ "offer_freeview": "Programas de las emisoras británicas e irlandesas que añadas",
+ "guide": "La guía de radio",
+ "guide_offer": "Así podrás decir \"¿qué hay en la radio esta noche?\" y \"¿cuándo es …?\". Es una pequeña skill aparte."
 }

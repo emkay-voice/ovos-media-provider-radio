@@ -26,5 +26,8 @@
  "radio.empty": "Inga stationer än. Sök nedan.",
  "radio.search": "Hitta en station",
  "radio.suggest": "Förslag med tablå",
- "radio.own_h": "Lägg till med adress"
+ "radio.own_h": "Lägg till med adress",
+ "radio.more": "Leverantörer för ditt land",
+ "radio.get": "Hämta",
+ "radio.ask": "Vill du kunna fråga vad som är på radio?"
 }

@@ -8,5 +8,9 @@
  "no_browser": "Un navegador non pode ler a programación desta fonte. As emisoras soan, pero a programación necesita un Emkay Home.",
  "own": "Engadida por ti",
  "programmes": "con programación",
- "chosen": "elixida"
+ "chosen": "elixida",
+ "offer": "{what}. Ten as súas propias condicións. Veralas cando estea instalado, e estará apagado ata que as aceptes.",
+ "offer_freeview": "Programas das emisoras británicas e irlandesas que engadas",
+ "guide": "A guía da radio",
+ "guide_offer": "Así poderás dicir \"que hai na radio esta noite?\" e \"cando é …?\". É unha pequena skill á parte."
 }

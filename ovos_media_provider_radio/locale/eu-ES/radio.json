@@ -4,5 +4,9 @@
  "no_browser": "Nabigatzaile batek ezin du iturri honen programazioa irakurri. Irratiek jotzen dute, baina programaziorako Emkay Home behar da.",
  "own": "Zuk gehitua",
  "programmes": "saioekin",
- "chosen": "aukeratuta"
+ "chosen": "aukeratuta",
+ "offer": "{what}. Bere baldintzak ditu. Instalatuta dagoenean ikusiko dituzu, eta itzalita egongo da onartu arte.",
+ "offer_freeview": "Gehitzen dituzun irrati britainiar eta irlandarren programak",
+ "guide": "Irrati-gida",
+ "guide_offer": "Horrela esan ahal izango duzu \"zer dago irratian gaur gauean?\" eta \"noiz da …?\". Skill txiki bat da, bere aldetik."
 }

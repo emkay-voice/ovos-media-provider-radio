@@ -13,5 +13,9 @@
  "no_browser": "Un navigateur ne peut pas lire les programmes de cette source. Les stations jouent, mais les programmes nécessitent un Emkay Home.",
  "own": "Ajoutée par toi",
  "programmes": "avec programmes",
- "chosen": "choisie"
+ "chosen": "choisie",
+ "offer": "{what}. Il a ses propres conditions. Vous les voyez une fois qu'il est installé, et il reste désactivé jusqu'à votre accord.",
+ "offer_freeview": "Les programmes des stations britanniques et irlandaises que vous ajoutez",
+ "guide": "Le guide de la radio",
+ "guide_offer": "Vous pourrez alors dire « qu'est-ce qu'il y a à la radio ce soir ? » et « quand passe … ? ». C'est une petite skill à part."
 }

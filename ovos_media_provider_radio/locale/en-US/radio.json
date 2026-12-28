@@ -9,5 +9,9 @@
  "no_browser": "A browser can't read this source's programmes. The stations play, but the programmes need an Emkay Home.",
  "own": "Added by you",
  "programmes": "with programmes",
- "chosen": "chosen"
+ "chosen": "chosen",
+ "offer": "{what}. It has terms of its own. You see them once it is fetched, and it is off until you accept them.",
+ "offer_freeview": "Programmes for the British and Irish stations you add",
+ "guide": "The radio guide",
+ "guide_offer": "Then you can say \"what is on the radio tonight?\" and \"when is …?\". It is a small skill of its own."
 }

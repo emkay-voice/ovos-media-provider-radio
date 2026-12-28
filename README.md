@@ -35,6 +35,9 @@ its terms first, and you judge yourself whether it is all right for you.
 | [ovos-radio-provider-fro](https://github.com/emkay-voice/ovos-radio-provider-fro) | Radio FRO, the free radio of Linz, Austria | you turn it on yourself |
 | [ovos-radio-provider-kexp](https://github.com/emkay-voice/ovos-radio-provider-kexp) | KEXP, Seattle | you turn it on yourself |
 
+The control panel offers the ones for your country that you don't have, and ovos-skill-radio, each with a button that fetches it
+(ovos-control-panel 0.0.1a124 or newer). Nothing is fetched by itself, and a provider's terms still come before it is turned on.
+
 To make one: [docs/providers.md](https://github.com/emkay-voice/ovos-media-provider-radio/blob/main/docs/providers.md).
 
 ## Your own stations and your own guide

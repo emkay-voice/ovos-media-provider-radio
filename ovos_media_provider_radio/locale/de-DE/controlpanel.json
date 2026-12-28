@@ -26,5 +26,8 @@
  "radio.empty": "Noch keine Sender. Suche unten.",
  "radio.search": "Einen Sender finden",
  "radio.suggest": "Vorschläge mit Programm",
- "radio.own_h": "Mit Adresse hinzufügen"
+ "radio.own_h": "Mit Adresse hinzufügen",
+ "radio.more": "Anbieter für dein Land",
+ "radio.get": "Holen",
+ "radio.ask": "Möchtest du fragen können, was im Radio läuft?"
 }

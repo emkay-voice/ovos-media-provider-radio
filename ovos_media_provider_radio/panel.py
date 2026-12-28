@@ -23,7 +23,7 @@ from ovos_spec_tools import standardize_lang
 from ovos_utils.log import LOG
 from ovos_utils.ocp import MediaEntry, MediaType, PlaybackType
 
-from . import own
+from . import offers, own
 from .once import NAME
 from .provider import fetch
 from .stations import OWN, texts
@@ -51,7 +51,7 @@ class Panel:
         for name, handler in (("stations", self.list), ("play", self.play), ("station.turn", self.turn_station), ("providers", self.providers),
                               ("provider.turn", self.turn), ("search", self.search), ("suggestions", self.suggestions), ("station.add", self.add),
                               ("own.add", self.own_add), ("own.remove", self.own_remove), ("settings", self.settings),
-                              ("settings.save", self.save), ("rooms", self.rooms), ("now.response", self.now)):
+                              ("settings.save", self.save), ("offers", self.offers), ("offers.guide", self.offer_guide), ("rooms", self.rooms), ("now.response", self.now)):
             bus.on(BUS + name, handler)
         for name in ("ovos.local_only.changed", "ovos.local_only.status.response"):
             bus.on(name, self.local_only)
@@ -87,6 +87,8 @@ class Panel:
         self.stations.player_knows_rooms = bool(message.data.get("player"))
 
     def installed(self, message):
+        self._guide = False                      # it may be gone; if not, it says so again
+        self.bus.emit(Message(BUS + "rooms.get"))
         if self.stations.load_providers():
             self._changed()
 
@@ -155,6 +157,14 @@ class Panel:
         self.stations.set(where, have + [name] if on == (where == "accepted") else have)
         self._changed()
         self._reply(message, on=on)
+
+    # -- what there is to fetch: the control panel installs it --------------------------------------
+
+    def offers(self, message):
+        self._reply(message, items=[] if self.stations.local_only else offers.providers(self.stations.country(self.lang), self.lang))
+
+    def offer_guide(self, message):
+        self._reply(message, items=[] if self.stations.local_only or self._guide else offers.guide(self.lang))
 
     # -- finding and adding -------------------------------------------------------------------------
 
