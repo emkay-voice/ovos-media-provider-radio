@@ -26,5 +26,8 @@
  "radio.empty": "Nog geen zenders. Zoek hieronder.",
  "radio.search": "Een zender zoeken",
  "radio.suggest": "Suggesties met programma",
- "radio.own_h": "Toevoegen met adres"
+ "radio.own_h": "Toevoegen met adres",
+ "radio.more": "Aanbieders voor jouw land",
+ "radio.get": "Ophalen",
+ "radio.ask": "Wil je kunnen vragen wat er op de radio is?"
 }

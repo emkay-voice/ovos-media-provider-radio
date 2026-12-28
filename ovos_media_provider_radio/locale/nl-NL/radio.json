@@ -10,5 +10,9 @@
  "no_browser": "Een browser kan de programma's van deze bron niet lezen. De zenders spelen, maar voor de programma's is een Emkay Home nodig.",
  "own": "Door jou toegevoegd",
  "programmes": "met programma",
- "chosen": "gekozen"
+ "chosen": "gekozen",
+ "offer": "{what}. Hij heeft eigen voorwaarden. Je ziet ze zodra hij is opgehaald, en hij staat uit tot je ze accepteert.",
+ "offer_freeview": "Programma's voor de Britse en Ierse zenders die je toevoegt",
+ "guide": "De radiogids",
+ "guide_offer": "Dan kun je zeggen: \"wat is er vanavond op de radio?\" en \"wanneer is …?\". Het is een kleine skill op zich."
 }

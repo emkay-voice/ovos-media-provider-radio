@@ -26,5 +26,8 @@
  "radio.empty": "Aínda non hai emisoras. Busca abaixo.",
  "radio.search": "Atopar unha emisora",
  "radio.suggest": "Suxestións con programación",
- "radio.own_h": "Engadir por enderezo"
+ "radio.own_h": "Engadir por enderezo",
+ "radio.more": "Provedores para o teu país",
+ "radio.get": "Obter",
+ "radio.ask": "Queres poder preguntar que hai na radio?"
 }

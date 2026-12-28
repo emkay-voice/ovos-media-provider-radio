@@ -11,5 +11,9 @@
  "no_browser": "En nettleser kan ikke lese programmet hos denne kilden. Stasjonene spiller, men programmet krever et Emkay Home.",
  "own": "Lagt til av deg",
  "programmes": "med program",
- "chosen": "valgt"
+ "chosen": "valgt",
+ "offer": "{what}. Den har sine egne vilkår. Du ser dem når den er hentet, og den er av til du godtar dem.",
+ "offer_freeview": "Programmer for de britiske og irske stasjonene du legger til",
+ "guide": "Radioguiden",
+ "guide_offer": "Da kan du si \"hva er på radioen i kveld?\" og \"når er …?\". Det er en liten skill for seg selv."
 }

@@ -9,5 +9,9 @@
  "no_browser": "Un navegador no pot llegir la programació d'aquesta font. Les emissores sonen, però la programació necessita un Emkay Home.",
  "own": "Afegida per tu",
  "programmes": "amb programació",
- "chosen": "triada"
+ "chosen": "triada",
+ "offer": "{what}. Té les seves pròpies condicions. Les veuràs quan estigui instal·lat, i estarà desactivat fins que les acceptis.",
+ "offer_freeview": "Programes de les emissores britàniques i irlandeses que afegeixis",
+ "guide": "La guia de ràdio",
+ "guide_offer": "Així podràs dir \"què fan a la ràdio aquest vespre?\" i \"quan fan …?\". És una petita skill a part."
 }

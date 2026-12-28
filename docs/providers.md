@@ -59,3 +59,9 @@ class VillageProvider(RadioProvider):
 Times are seconds since 1970 (UTC). The whole contract is in
 [provider.py](https://github.com/emkay-voice/ovos-media-provider-radio/blob/main/ovos_media_provider_radio/provider.py), and
 [ovos-radio-provider-dr](https://github.com/emkay-voice/ovos-radio-provider-dr) is one to look at.
+
+## In the control panel
+
+To have a provider offered to people in its country, add it to `PROVIDERS` in
+[offers.py](https://github.com/emkay-voice/ovos-media-provider-radio/blob/main/ovos_media_provider_radio/offers.py) and to the `packages` in
+`controlpanel.json`. A test checks that the two agree.

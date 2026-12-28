@@ -66,6 +66,7 @@
    "key": "id",
    "title": "{name}",
    "text": "{about}",
+   "hide_empty": true,
    "actions": [
     {
      "label": "radio.accept",
@@ -85,6 +86,21 @@
    ]
   },
   {
+   "type": "packages",
+   "heading": "radio.more",
+   "query": "ovos.radio.offers",
+   "packages": [
+    "ovos-radio-provider-dr",
+    "ovos-radio-provider-freeview",
+    "ovos-radio-provider-rnz",
+    "ovos-radio-provider-kexp",
+    "ovos-radio-provider-ebc",
+    "ovos-radio-provider-camara",
+    "ovos-radio-provider-fro"
+   ],
+   "label": "radio.get"
+  },
+  {
    "type": "list",
    "heading": "radio.suggest",
    "query": "ovos.radio.suggestions",
@@ -99,6 +115,15 @@
      "done": "radio.added"
     }
    ]
+  },
+  {
+   "type": "packages",
+   "heading": "radio.ask",
+   "query": "ovos.radio.offers.guide",
+   "packages": [
+    "ovos-skill-radio"
+   ],
+   "label": "radio.get"
   },
   {
    "type": "text",

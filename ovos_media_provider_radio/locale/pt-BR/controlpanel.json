@@ -26,5 +26,8 @@
  "radio.empty": "Ainda não há estações. Pesquise abaixo.",
  "radio.search": "Encontrar uma estação",
  "radio.suggest": "Sugestões com programação",
- "radio.own_h": "Adicionar pelo endereço"
+ "radio.own_h": "Adicionar pelo endereço",
+ "radio.more": "Provedores para o seu país",
+ "radio.get": "Obter",
+ "radio.ask": "Quer poder perguntar o que está passando no rádio?"
 }

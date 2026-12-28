@@ -129,3 +129,41 @@ def test_others_are_told_of_a_change(radio):
     radio.bus.emit(Message("ovos.pip.uninstall.complete"))
     radio.bus.emit(Message("ovos.pip.install.complete"))
     assert list(radio.providers) == ["public"] and [m.msg_type for m in radio.sent].count("ovos.radio.changed") == 1
+
+
+def test_providers_for_the_country_are_offered(radio, monkeypatch):
+    from ovos_media_provider_radio import offers
+    here = {"ovos-radio-provider-ebc"}
+    monkeypatch.setattr(offers, "is_here", lambda package: package in here)
+    monkeypatch.setattr(type(radio), "country", staticmethod(lambda lang: "BR"))
+    items = ask(radio, "offers")["items"]
+    assert [i["package"] for i in items] == ["ovos-radio-provider-camara"]           # the other one is installed
+    assert "terms" in items[0]["text"] and "{" not in items[0]["text"]
+    monkeypatch.setattr(type(radio), "country", staticmethod(lambda lang: "SE"))
+    assert ask(radio, "offers") == {"items": []}
+    monkeypatch.setattr(type(radio), "country", staticmethod(lambda lang: "GB"))
+    assert ask(radio, "offers")["items"][0]["text"].startswith("Programmes for the British")
+    radio.local_only = True
+    assert ask(radio, "offers") == {"items": []} == ask(radio, "offers.guide")
+
+
+def test_the_guide_is_offered_until_it_is_here(radio, monkeypatch):
+    from ovos_media_provider_radio import offers
+    here = set()
+    monkeypatch.setattr(offers, "is_here", lambda package: package in here)
+    assert [i["package"] for i in ask(radio, "offers.guide")["items"]] == ["ovos-skill-radio"]
+    radio.bus.emit(Message("ovos.radio.rooms", {"rooms": []}))                       # it runs somewhere else
+    assert ask(radio, "offers.guide") == {"items": []}
+    radio.bus.emit(Message("ovos.pip.uninstall.complete"))
+    assert ask(radio, "offers.guide")["items"]
+    here.add("ovos-skill-radio")
+    assert ask(radio, "offers.guide") == {"items": []}
+
+
+def test_the_page_names_what_is_offered():
+    from pathlib import Path
+
+    from ovos_media_provider_radio import offers
+    page = json.loads((Path(offers.__file__).parent / "controlpanel.json").read_text(encoding="utf-8"))
+    named = [b["packages"] for b in page["blocks"] if b["type"] == "packages"]
+    assert named == [list(offers.PROVIDERS), [offers.GUIDE]]

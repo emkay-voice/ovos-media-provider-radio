@@ -26,5 +26,8 @@
  "radio.empty": "Encara no hi ha emissores. Cerca a sota.",
  "radio.search": "Troba una emissora",
  "radio.suggest": "Suggeriments amb programació",
- "radio.own_h": "Afegeix per adreça"
+ "radio.own_h": "Afegeix per adreça",
+ "radio.more": "Proveïdors per al teu país",
+ "radio.get": "Obtén",
+ "radio.ask": "Vols poder preguntar què fan a la ràdio?"
 }

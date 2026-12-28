@@ -26,5 +26,8 @@
  "radio.empty": "Ingen stasjoner ennå. Søk under.",
  "radio.search": "Finn en stasjon",
  "radio.suggest": "Forslag med program",
- "radio.own_h": "Legg til med adresse"
+ "radio.own_h": "Legg til med adresse",
+ "radio.more": "Leverandører for landet ditt",
+ "radio.get": "Hent",
+ "radio.ask": "Vil du kunne spørre hva som er på radioen?"
 }

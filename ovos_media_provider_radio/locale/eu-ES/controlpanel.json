@@ -26,5 +26,8 @@
  "radio.empty": "Oraindik ez dago katerik. Bilatu behean.",
  "radio.search": "Aurkitu kate bat",
  "radio.suggest": "Saioak dituzten proposamenak",
- "radio.own_h": "Gehitu helbidearekin"
+ "radio.own_h": "Gehitu helbidearekin",
+ "radio.more": "Zure herrialderako hornitzaileak",
+ "radio.get": "Lortu",
+ "radio.ask": "Irratian zer dagoen galdetu ahal izan nahi duzu?"
 }

@@ -11,5 +11,9 @@
  "no_browser": "En webbläsare kan inte läsa programmet hos den här källan. Stationerna spelar, men programmet kräver ett Emkay Home.",
  "own": "Tillagd av dig",
  "programmes": "med tablå",
- "chosen": "vald"
+ "chosen": "vald",
+ "offer": "{what}. Den har egna villkor. Du ser dem när den är hämtad, och den är avstängd tills du godkänner dem.",
+ "offer_freeview": "Tablåer för de brittiska och irländska stationer du lägger till",
+ "guide": "Radioguiden",
+ "guide_offer": "Då kan du säga \"vad är det på radio i kväll?\" och \"när är …?\". Det är en egen liten skill."
 }

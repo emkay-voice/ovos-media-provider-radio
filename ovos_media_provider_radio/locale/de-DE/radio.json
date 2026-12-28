@@ -11,5 +11,9 @@
  "no_browser": "Ein Browser kann das Programm dieser Quelle nicht lesen. Die Sender spielen, aber das Programm braucht ein Emkay Home.",
  "own": "Von dir hinzugefügt",
  "programmes": "mit Programm",
- "chosen": "ausgewählt"
+ "chosen": "ausgewählt",
+ "offer": "{what}. Er hat eigene Bedingungen. Du siehst sie, sobald er geholt ist, und er bleibt aus, bis du zustimmst.",
+ "offer_freeview": "Programme für die britischen und irischen Sender, die du hinzufügst",
+ "guide": "Der Radioführer",
+ "guide_offer": "Dann kannst du sagen: \"Was läuft heute Abend im Radio?\" und \"Wann kommt …?\". Das ist ein kleiner eigener Skill."
 }

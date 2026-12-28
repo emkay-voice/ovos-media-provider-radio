@@ -42,6 +42,14 @@ listens:
     does: 'control panel: the providers installed, and the terms of those not turned on yet'
     group: read
     reply: '{items: [{id, name, about, on, ask, can}]}'
+  ovos.radio.offers:
+    does: 'control panel: the providers for the device''s country that aren''t installed. The control panel installs them'
+    group: read
+    reply: '{items: [{package, name, text}]}'
+  ovos.radio.offers.guide:
+    does: 'control panel: ovos-skill-radio, when it isn''t here'
+    group: read
+    reply: '{items: [{package, name, text}]}'
   ovos.radio.provider.turn:
     does: 'control panel: turns a provider on or off. For one with terms, on means the user has read them'
     group: admin
