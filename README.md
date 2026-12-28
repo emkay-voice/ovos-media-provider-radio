@@ -36,8 +36,8 @@ its terms first, and you judge yourself whether it is all right for you.
 | [ovos-radio-provider-abc](https://github.com/emkay-voice/ovos-radio-provider-abc) | ABC, Australia: Radio National, triple j, Classic, NewsRadio and the local stations | you turn it on yourself |
 | [ovos-radio-provider-freie-radios](https://github.com/emkay-voice/ovos-radio-provider-freie-radios) | Free radios in Austria: Radio AGORA, CR 94.4, Radio Helsinki (Graz), FREIRAD | you turn it on yourself |
 | [ovos-radio-provider-err](https://github.com/emkay-voice/ovos-radio-provider-err) | ERR, Estonia: Vikerraadio, Raadio 2, Klassikaraadio, Raadio 4 and Raadio Tallinn | you turn it on yourself |
-| [ovos-radio-provider-rtbf](https://github.com/emkay-voice/ovos-radio-provider-rtbf) | RTBF, Belgium: La Première, VivaCité, Musiq3, Classic 21 and Tipik | you turn it on yourself |
-| [ovos-radio-provider-rts](https://github.com/emkay-voice/ovos-radio-provider-rts) | RTS, Switzerland: RTS Première, Espace 2, Couleur 3 and Option Musique, today only | you turn it on yourself |
+| [ovos-radio-provider-rtbf](https://github.com/emkay-voice/ovos-radio-provider-rtbf) | RTBF, Belgium: La Première, VivaCité, Musiq3, Classic 21 and Tipik, today only | you turn it on yourself |
+| [ovos-radio-provider-rts](https://github.com/emkay-voice/ovos-radio-provider-rts) | RTS, Switzerland: RTS Première, Espace 2 and Option Musique, today only, and Couleur 3 | you turn it on yourself |
 | [ovos-radio-provider-vatican](https://github.com/emkay-voice/ovos-radio-provider-vatican) | Vatican Radio in fourteen languages | you turn it on yourself |
 | [ovos-radio-provider-romania](https://github.com/emkay-voice/ovos-radio-provider-romania) | Radio România: Actualități with its programmes, Cultural, Muzical, Antena Satelor and more without | you turn it on yourself |
 | [ovos-radio-provider-kexp](https://github.com/emkay-voice/ovos-radio-provider-kexp) | KEXP, Seattle | you turn it on yourself |
