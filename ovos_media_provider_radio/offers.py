@@ -32,6 +32,7 @@ PROVIDERS = {
     "ovos-radio-provider-abc": ("ABC", ("AU",), "Radio National, triple j, Classic"),
     "ovos-radio-provider-freie-radios": ("Freie Radios", ("AT",), "Radio AGORA, CR 94.4, Radio Helsinki, FREIRAD"),
     "ovos-radio-provider-err": ("ERR", ("EE",), "Vikerraadio, Raadio 2, Klassikaraadio"),
+    "ovos-radio-provider-rtbf": ("RTBF", ("BE",), "La Première, VivaCité, Musiq3, Classic 21, Tipik"),
 }
 
 

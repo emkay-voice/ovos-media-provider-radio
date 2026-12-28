@@ -99,7 +99,8 @@
     "ovos-radio-provider-fro",
     "ovos-radio-provider-abc",
     "ovos-radio-provider-freie-radios",
-    "ovos-radio-provider-err"
+    "ovos-radio-provider-err",
+    "ovos-radio-provider-rtbf"
    ],
    "label": "radio.get"
   },
