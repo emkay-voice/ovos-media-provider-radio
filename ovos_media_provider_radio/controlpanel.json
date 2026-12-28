@@ -98,7 +98,8 @@
     "ovos-radio-provider-camara",
     "ovos-radio-provider-fro",
     "ovos-radio-provider-abc",
-    "ovos-radio-provider-freie-radios"
+    "ovos-radio-provider-freie-radios",
+    "ovos-radio-provider-err"
    ],
    "label": "radio.get"
   },

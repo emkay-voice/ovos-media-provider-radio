@@ -8,7 +8,7 @@ This is an alpha.
 ## Examples
 
 - "Play P1", "play KEXP"
-- "Play the latest episode of Genstart", "play Genstart from the 23rd of December", "play Genstart from yesterday" – when a provider has recordings (DR, KEXP, Radio FRO, EBC, Rádio Câmara, ABC, Austria's free radios)
+- "Play the latest episode of Genstart", "play Genstart from the 23rd of December", "play Genstart from yesterday" – when a provider has recordings (DR, KEXP, Radio FRO, EBC, Rádio Câmara, ABC, Austria's free radios, ERR)
 
 With [ovos-skill-radio](https://github.com/emkay-voice/ovos-skill-radio) you can also ask what is on, and when a programme is on. It uses the
 stations here. You don't need it to hear them.
@@ -35,6 +35,7 @@ its terms first, and you judge yourself whether it is all right for you.
 | [ovos-radio-provider-fro](https://github.com/emkay-voice/ovos-radio-provider-fro) | Radio FRO, the free radio of Linz, Austria | you turn it on yourself |
 | [ovos-radio-provider-abc](https://github.com/emkay-voice/ovos-radio-provider-abc) | ABC, Australia: Radio National, triple j, Classic, NewsRadio and the local stations | you turn it on yourself |
 | [ovos-radio-provider-freie-radios](https://github.com/emkay-voice/ovos-radio-provider-freie-radios) | Free radios in Austria: Radio AGORA, CR 94.4 | you turn it on yourself |
+| [ovos-radio-provider-err](https://github.com/emkay-voice/ovos-radio-provider-err) | ERR, Estonia: Vikerraadio, Raadio 2, Klassikaraadio, Raadio 4 and Raadio Tallinn | you turn it on yourself |
 | [ovos-radio-provider-kexp](https://github.com/emkay-voice/ovos-radio-provider-kexp) | KEXP, Seattle | you turn it on yourself |
 
 The control panel offers the ones for your country that you don't have, and ovos-skill-radio, each with a button that fetches it
@@ -95,7 +96,8 @@ Make the file if it isn't there. If it is, add your line inside its `{ }` and ke
 [camara](https://github.com/emkay-voice/ovos-radio-provider-camara#without-the-control-panel),
 [fro](https://github.com/emkay-voice/ovos-radio-provider-fro#without-the-control-panel),
 [abc](https://github.com/emkay-voice/ovos-radio-provider-abc#without-the-control-panel),
-[freie-radios](https://github.com/emkay-voice/ovos-radio-provider-freie-radios#without-the-control-panel) and
+[freie-radios](https://github.com/emkay-voice/ovos-radio-provider-freie-radios#without-the-control-panel),
+[err](https://github.com/emkay-voice/ovos-radio-provider-err#without-the-control-panel) and
 [kexp](https://github.com/emkay-voice/ovos-radio-provider-kexp#without-the-control-panel). One without terms is on when it is
 installed: write its name in `off` to turn it off.
 
