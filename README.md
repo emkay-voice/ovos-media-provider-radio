@@ -8,7 +8,7 @@ This is an alpha.
 ## Examples
 
 - "Play P1", "play KEXP"
-- "Play the latest episode of Genstart", "play Genstart from the 23rd of December", "play Genstart from yesterday" – when a provider has recordings (DR, KEXP, Radio FRO)
+- "Play the latest episode of Genstart", "play Genstart from the 23rd of December", "play Genstart from yesterday" – when a provider has recordings (DR, KEXP, Radio FRO, EBC, Rádio Câmara, ABC)
 
 With [ovos-skill-radio](https://github.com/emkay-voice/ovos-skill-radio) you can also ask what is on, and when a programme is on. It uses the
 stations here. You don't need it to hear them.
