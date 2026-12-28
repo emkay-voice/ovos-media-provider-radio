@@ -59,6 +59,12 @@ A station of your own with the same name as one in a guide, "P1" or "DR P1", get
 programmes to the stations you add from its country: a station found at Radio Browser says where it is from, so P1 is never taken for
 another country's P1.
 
+## Try them all
+
+[tools/radiotest.sh](tools/radiotest.sh) says *play …* for every station you have turned on, one after another, in
+[Emkay Terminal](https://github.com/emkay-voice/terminal), and writes down which ones played, how fast, and what took the sentence. With `ear`
+you listen, and press Enter when you hear it. How to fetch it stands in its first lines.
+
 ## Without the control panel
 
 The settings are in `~/.config/mycroft/media_providers/radio.json`:
