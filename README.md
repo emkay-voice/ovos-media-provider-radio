@@ -33,6 +33,7 @@ its terms first, and you judge yourself whether it is all right for you.
 | [ovos-radio-provider-ebc](https://github.com/emkay-voice/ovos-radio-provider-ebc) | Rádio MEC and Rádio Nacional, Brazil | you turn it on yourself |
 | [ovos-radio-provider-camara](https://github.com/emkay-voice/ovos-radio-provider-camara) | Rádio Câmara, the radio of Brazil's Chamber of Deputies | you turn it on yourself |
 | [ovos-radio-provider-fro](https://github.com/emkay-voice/ovos-radio-provider-fro) | Radio FRO, the free radio of Linz, Austria | you turn it on yourself |
+| [ovos-radio-provider-abc](https://github.com/emkay-voice/ovos-radio-provider-abc) | ABC, Australia: Radio National, triple j, Classic, NewsRadio and the local stations | you turn it on yourself |
 | [ovos-radio-provider-kexp](https://github.com/emkay-voice/ovos-radio-provider-kexp) | KEXP, Seattle | you turn it on yourself |
 
 The control panel offers the ones for your country that you don't have, and ovos-skill-radio, each with a button that fetches it
@@ -91,7 +92,8 @@ Make the file if it isn't there. If it is, add your line inside its `{ }` and ke
 [rnz](https://github.com/emkay-voice/ovos-radio-provider-rnz#without-the-control-panel),
 [ebc](https://github.com/emkay-voice/ovos-radio-provider-ebc#without-the-control-panel),
 [camara](https://github.com/emkay-voice/ovos-radio-provider-camara#without-the-control-panel),
-[fro](https://github.com/emkay-voice/ovos-radio-provider-fro#without-the-control-panel) and
+[fro](https://github.com/emkay-voice/ovos-radio-provider-fro#without-the-control-panel),
+[abc](https://github.com/emkay-voice/ovos-radio-provider-abc#without-the-control-panel) and
 [kexp](https://github.com/emkay-voice/ovos-radio-provider-kexp#without-the-control-panel). One without terms is on when it is
 installed: write its name in `off` to turn it off.
 

@@ -96,7 +96,8 @@
     "ovos-radio-provider-kexp",
     "ovos-radio-provider-ebc",
     "ovos-radio-provider-camara",
-    "ovos-radio-provider-fro"
+    "ovos-radio-provider-fro",
+    "ovos-radio-provider-abc"
    ],
    "label": "radio.get"
   },
