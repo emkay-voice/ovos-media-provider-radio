@@ -1,0 +1,82 @@
+{
+ "today": [
+  "avui"
+ ],
+ "yesterday": [
+  "ahir"
+ ],
+ "weekdays": [
+  [
+   "dilluns"
+  ],
+  [
+   "dimarts"
+  ],
+  [
+   "dimecres"
+  ],
+  [
+   "dijous"
+  ],
+  [
+   "divendres"
+  ],
+  [
+   "dissabte"
+  ],
+  [
+   "diumenge"
+  ]
+ ],
+ "ago": [
+  [
+   "dilluns passat"
+  ],
+  [
+   "dimarts passat"
+  ],
+  [
+   "dimecres passat"
+  ],
+  [
+   "dijous passat"
+  ],
+  [
+   "divendres passat"
+  ],
+  [
+   "dissabte passat"
+  ],
+  [
+   "diumenge passat"
+  ]
+ ],
+ "months": [
+  "gener",
+  "febrer",
+  "març",
+  "abril",
+  "maig",
+  "juny",
+  "juliol",
+  "agost",
+  "setembre",
+  "octubre",
+  "novembre",
+  "desembre"
+ ],
+ "from": [
+  "de",
+  "del"
+ ],
+ "small": [
+  "el",
+  "de",
+  "del"
+ ],
+ "first": [],
+ "joined": {
+  "dahir": "de ahir",
+  "davui": "de avui"
+ }
+}

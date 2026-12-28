@@ -49,7 +49,8 @@ class VillageProvider(RadioProvider):
   `ovos_media_provider_radio.provider` finds them by `key(name)`. Without either ovos-skill-radio looks for one at radio-browser.info, by the station's name,
   and else shows the first letter. Only https, and only when the source lets others show it.
 - **`steady = True`** when the source changes once or twice a day: then it is asked once a day.
-- **`latest()`** is for sources whose recordings may be played by others, for instance a podcast feed.
+- **`recordings()`** is for sources whose recordings may be played by others, for instance a podcast feed: the newest first, and `start` when
+  each was sent, so one can ask for "Genstart from the 26th of December".
 - **"Play …" is not your business.** Your stations and recordings are given to OpenVoiceOS' media player, found by `name` and `says`. A provider
   needs to know nothing of OCP or mediavocab.
 - **The programmes** are for [ovos-skill-radio](https://github.com/emkay-voice/ovos-skill-radio), which asks for them.

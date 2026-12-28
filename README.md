@@ -8,7 +8,7 @@ This is an alpha.
 ## Examples
 
 - "Play P1", "play KEXP"
-- "Play the latest episode of Brinkmanns briks" – when a provider has recordings
+- "Play the latest episode of Genstart", "play Genstart from the 23rd of December", "play Genstart from yesterday" – when a provider has recordings
 
 With [ovos-skill-radio](https://github.com/emkay-voice/ovos-skill-radio) you can also ask what is on, and when a programme is on. It uses the
 stations here. You don't need it to hear them.
@@ -127,7 +127,7 @@ In a browser (Emkay), where there is no messagebus to connect to, the host gives
 ## Privacy
 
 A station you hear sees the device's internet address, and so does the site with its logo, when the player shows one. A search in the control panel sends the name you typed to radio-browser.info. When you
-ask for the latest episode of something, that is looked up at the source. When Emkay keeps to the device ("local only"), nothing is
+ask for the latest episode of something, or the one from a day, that is looked up at the source. When Emkay keeps to the device ("local only"), nothing is
 found or played.
 
 ## Languages

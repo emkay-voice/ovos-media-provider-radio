@@ -2,6 +2,7 @@
 import json
 import os
 import tempfile
+import time
 from pathlib import Path
 
 # keep the tests' configuration and data out of the user's folders
@@ -40,8 +41,10 @@ def make_providers():
                     Station("p4", "P4 København", "The Public", "https://radio.example.org/p4.mp3", ["p4"], main=False),
                     Station("bad", "Bad", "")]
 
-        def latest(self, words, lang):
-            return Programme(0, "The good hour: Last week", url="https://radio.example.org/rec.mp3") if words == "the good hour" else None
+        def recordings(self, words, lang):
+            now = int(time.time())
+            return [Programme(now - 7 * 86400 * i, f"The good hour: {i} weeks ago", url=f"https://radio.example.org/rec{i}.mp3") for i in range(1, 60)
+                    ] if words == "the good hour" else []
 
     class Terms(RadioProvider):
         name, title, terms = "terms", "With terms", {"en-US": "Read this", "da-DK": "Læs det her"}

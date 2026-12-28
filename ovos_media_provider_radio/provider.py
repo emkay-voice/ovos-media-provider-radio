@@ -38,7 +38,7 @@ class Programme:
     title: str
     end: Optional[int] = None     # not known: None
     about: str = ""               # a sentence or two
-    url: str = ""                 # a recording of it (latest())
+    url: str = ""                 # a recording of it (recordings())
 
 
 class RadioProvider:
@@ -91,9 +91,10 @@ class RadioProvider:
         names = {key(n): n for n in self.known("")}
         return {s: names[key(n)] for s, n in stations.items() if key(n) in names}
 
-    def latest(self, words: str, lang: str) -> Optional[Programme]:
-        """The newest recording of a programme by its name, one that may be played (`url`): "play the latest …"."""
-        return None
+    def recordings(self, words: str, lang: str) -> List[Programme]:
+        """The recordings of a programme by its name, the newest first, that may be played (`url`): "play the latest …",
+        "play … from the 26th of December". `start` is when it was sent; 0 when that isn't known."""
+        return []
 
     def shutdown(self):
         pass

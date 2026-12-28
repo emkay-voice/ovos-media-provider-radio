@@ -1,0 +1,68 @@
+{
+ "today": [
+  "gaur"
+ ],
+ "yesterday": [
+  "atzo"
+ ],
+ "weekdays": [
+  [
+   "astelehena",
+   "asteleheneko"
+  ],
+  [
+   "asteartea",
+   "asteartekoa",
+   "asteartekoak",
+   "astearteko"
+  ],
+  [
+   "asteazkena",
+   "asteazkeneko"
+  ],
+  [
+   "osteguna",
+   "osteguneko"
+  ],
+  [
+   "ostirala",
+   "ostiraleko"
+  ],
+  [
+   "larunbata",
+   "larunbateko"
+  ],
+  [
+   "igandea",
+   "igandeko"
+  ]
+ ],
+ "ago": [
+  [],
+  [],
+  [],
+  [],
+  [],
+  [],
+  []
+ ],
+ "months": [
+  "urtarrilaren",
+  "otsailaren",
+  "martxoaren",
+  "apirilaren",
+  "maiatzaren",
+  "ekainaren",
+  "uztailaren",
+  "abuztuaren",
+  "irailaren",
+  "urriaren",
+  "azaroaren",
+  "abenduaren"
+ ],
+ "from": [],
+ "small": [],
+ "first": [
+  "atzoko"
+ ]
+}

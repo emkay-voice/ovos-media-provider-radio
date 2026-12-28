@@ -29,7 +29,7 @@ def test_play_by_name(radio):
 
 def test_play_the_latest(radio):
     r, = find(radio, "the latest episode of the good hour", recordings=True, medium=MediaType.PODCAST)
-    assert (r.work.title, r.uri, r.stream_mode) == ("The good hour: Last week", "https://radio.example.org/rec.mp3", StreamMode.ON_DEMAND)
+    assert (r.work.title, r.uri, r.stream_mode) == ("The good hour: 1 weeks ago", "https://radio.example.org/rec1.mp3", StreamMode.ON_DEMAND)
     assert not find(radio, "the latest episode of x", recordings=True) and not find(radio, "the good hour", recordings=True)
     assert not find(radio, "the latest episode of the good hour")
     for lang in LANGS:                           # every language's sentences

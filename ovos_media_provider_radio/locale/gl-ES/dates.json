@@ -1,0 +1,78 @@
+{
+ "today": [
+  "hoxe"
+ ],
+ "yesterday": [
+  "onte"
+ ],
+ "weekdays": [
+  [
+   "luns"
+  ],
+  [
+   "martes"
+  ],
+  [
+   "mércores"
+  ],
+  [
+   "xoves"
+  ],
+  [
+   "venres"
+  ],
+  [
+   "sábado"
+  ],
+  [
+   "domingo"
+  ]
+ ],
+ "ago": [
+  [
+   "luns pasado"
+  ],
+  [
+   "martes pasado"
+  ],
+  [
+   "mércores pasado"
+  ],
+  [
+   "xoves pasado"
+  ],
+  [
+   "venres pasado"
+  ],
+  [
+   "sábado pasado"
+  ],
+  [
+   "domingo pasado"
+  ]
+ ],
+ "months": [
+  "xaneiro",
+  "febreiro",
+  "marzo",
+  "abril",
+  "maio",
+  "xuño",
+  "xullo",
+  "agosto",
+  "setembro",
+  "outubro",
+  "novembro",
+  "decembro"
+ ],
+ "from": [
+  "de",
+  "do"
+ ],
+ "small": [
+  "o",
+  "de",
+  "do"
+ ],
+ "first": []
+}

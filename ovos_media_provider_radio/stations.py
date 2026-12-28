@@ -15,6 +15,7 @@
 """The stations: those of the providers that are on (`ovos.radio.provider`, see provider.py), and the user's own. And what
 the user has chosen, in one file. There is one Stations in a process, here(): OCP finds stations in it, and
 ovos-skill-radio makes its guide from it. In another process there is another, that reads the same file."""
+import datetime
 import json
 import os
 import re
@@ -28,7 +29,7 @@ from ovos_config.locations import get_xdg_config_save_path
 from ovos_spec_tools import expand
 from ovos_utils.log import LOG
 
-from . import own
+from . import dates, own
 from .provider import ENTRY_POINT, Station, fits
 from .rooms import for_player, rooms_in, with_mark
 
@@ -205,25 +206,29 @@ class Stations:
         return best
 
     def latest(self, phrase, lang):
-        """recording() of the programme in "the latest episode of Brinkmanns briks". OCP has taken "play" off."""
-        said = norm(phrase)
+        """recording() of the programme in "the latest episode of Brinkmanns briks" or "Genstart from yesterday". OCP has
+        taken "play" off."""
+        said, now = norm(phrase), datetime.date.today()
         for line in words("latest.voc", lang):
             for sentence in expand(line.replace("{programme}", "PROGRAMME")):
                 m = re.fullmatch(norm(sentence).replace("programme", "(.+)"), said)
                 if m:
                     return self.recording(m[1], lang)
-        return "", None
+        says = json.loads("\n".join(words("dates.json", lang)))
+        programme, day = dates.split(" ".join(says.get("joined", {}).get(w, w) for w in said.split()), says, now)
+        return self.recording(programme, lang, day) if day else ("", None)
 
-    def recording(self, programme, lang):
-        """(who has it, the latest edition), or ("", None)."""
+    def recording(self, programme, lang, day=None):
+        """(who has it, the latest edition, or the one from that day), or ("", None)."""
         for name, provider in self.providers.items():
             if self.is_on(name) and not self.local_only:
                 try:
-                    p = provider.latest(programme, lang)
+                    found = provider.recordings(programme, lang)
                 except Exception as e:  # noqa: BLE001
                     LOG.warning(f"radio: no recordings from {name}: {e}")
                     continue
-                if p and own.good(p.url):
+                p = next((p for p in found if own.good(p.url) and (not day or p.start and datetime.date.fromtimestamp(p.start) == day)), None)
+                if p:
                     return provider.title or name, p
         return "", None
 

@@ -1,0 +1,77 @@
+{
+ "today": [
+  "vandaag"
+ ],
+ "yesterday": [
+  "gisteren"
+ ],
+ "weekdays": [
+  [
+   "maandag"
+  ],
+  [
+   "dinsdag"
+  ],
+  [
+   "woensdag"
+  ],
+  [
+   "donderdag"
+  ],
+  [
+   "vrijdag"
+  ],
+  [
+   "zaterdag"
+  ],
+  [
+   "zondag"
+  ]
+ ],
+ "ago": [
+  [
+   "afgelopen maandag"
+  ],
+  [
+   "afgelopen dinsdag"
+  ],
+  [
+   "afgelopen woensdag"
+  ],
+  [
+   "afgelopen donderdag"
+  ],
+  [
+   "afgelopen vrijdag"
+  ],
+  [
+   "afgelopen zaterdag"
+  ],
+  [
+   "afgelopen zondag"
+  ]
+ ],
+ "months": [
+  "januari",
+  "februari",
+  "maart",
+  "april",
+  "mei",
+  "juni",
+  "juli",
+  "augustus",
+  "september",
+  "oktober",
+  "november",
+  "december"
+ ],
+ "from": [
+  "van",
+  "op"
+ ],
+ "small": [
+  "de"
+ ],
+ "first": [],
+ "joined": {}
+}

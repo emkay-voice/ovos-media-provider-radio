@@ -12,7 +12,7 @@ def shape(x):
 @pytest.mark.parametrize("lang", LANGS)
 def test_texts(lang):
     here, english = ROOT / "locale" / lang, ROOT / "locale" / "en-US"
-    assert sorted(f.name for f in here.iterdir()) == ["controlpanel.json", "latest.voc", "radio.json", "radio.voc"]
+    assert sorted(f.name for f in here.iterdir()) == ["controlpanel.json", "dates.json", "latest.voc", "radio.json", "radio.voc"]
     for name in ("controlpanel.json", "radio.json"):
         assert shape(load(here / name)) == shape(load(english / name)), name
     assert all("{programme}" in line for line in (here / "latest.voc").read_text(encoding="utf-8").splitlines())

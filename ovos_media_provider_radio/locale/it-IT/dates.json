@@ -1,0 +1,81 @@
+{
+ "today": [
+  "oggi"
+ ],
+ "yesterday": [
+  "ieri"
+ ],
+ "weekdays": [
+  [
+   "lunedì"
+  ],
+  [
+   "martedì"
+  ],
+  [
+   "mercoledì"
+  ],
+  [
+   "giovedì"
+  ],
+  [
+   "venerdì"
+  ],
+  [
+   "sabato"
+  ],
+  [
+   "domenica"
+  ]
+ ],
+ "ago": [
+  [
+   "lunedì scorso"
+  ],
+  [
+   "martedì scorso"
+  ],
+  [
+   "mercoledì scorso"
+  ],
+  [
+   "giovedì scorso"
+  ],
+  [
+   "venerdì scorso"
+  ],
+  [
+   "sabato scorso"
+  ],
+  [
+   "domenica scorsa"
+  ]
+ ],
+ "months": [
+  "gennaio",
+  "febbraio",
+  "marzo",
+  "aprile",
+  "maggio",
+  "giugno",
+  "luglio",
+  "agosto",
+  "settembre",
+  "ottobre",
+  "novembre",
+  "dicembre"
+ ],
+ "from": [
+  "di",
+  "del",
+  "dell",
+  "della"
+ ],
+ "small": [
+  "il",
+  "l",
+  "del",
+  "di"
+ ],
+ "first": []
+}

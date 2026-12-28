@@ -15,10 +15,11 @@
 """Radio stations for OpenVoiceOS' media player: "play P1".
 
 OCP loads these MediaProviders (opm.media.provider) and asks them: "radio" for a station, "radio-recordings" for "play the
-latest episode of …". The stations come from small packages, one for each source, and from the user; see stations.py. This
+latest episode of …" and "play … from yesterday". The stations come from small packages, one for each source, and from the user; see stations.py. This
 file is the only place that speaks mediavocab: a station is a Work (RADIO), and its address a Release that goes on and on
 (StreamMode.CONTINUOUS); a recording is a PODCAST, ON_DEMAND.
 """
+import datetime
 import threading
 from typing import ClassVar
 
@@ -91,11 +92,15 @@ class RadioMediaProvider(MediaProvider):
 
 
 class RecordingsMediaProvider(RadioMediaProvider):
-    """"The latest episode of Brinkmanns briks", of a radio provider that may play recordings."""
+    """"The latest episode of Brinkmanns briks" or "Genstart from the 26th of December", of a provider that may play recordings.
+    When it was sent stands with the name: the latest one can be old."""
     name: ClassVar[str] = RECORDINGS
     SERVED_MEDIA: ClassVar[set] = {MediaType.PODCAST}
 
     def search(self, signals, lang="en-us", *, supported_playback_types=None, blocked_genres=None, region=None, session_id=None):
         phrase = self._asked(signals, supported_playback_types)
         by, p = self.stations.latest(phrase, lang) if phrase else ("", None)
-        return [_release(RECORDINGS, MediaType.PODCAST, StreamMode.ON_DEMAND, p.title, by, p.url, 1.0)] if p else []
+        if not p:
+            return []
+        by += f", {datetime.date.fromtimestamp(p.start)}" if p.start else ""
+        return [_release(RECORDINGS, MediaType.PODCAST, StreamMode.ON_DEMAND, p.title, by, p.url, 1.0)]

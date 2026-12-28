@@ -1,0 +1,82 @@
+{
+ "today": [
+  "i dag",
+  "idag"
+ ],
+ "yesterday": [
+  "i går",
+  "igår"
+ ],
+ "weekdays": [
+  [
+   "mandag"
+  ],
+  [
+   "tirsdag"
+  ],
+  [
+   "onsdag"
+  ],
+  [
+   "torsdag"
+  ],
+  [
+   "fredag"
+  ],
+  [
+   "lørdag"
+  ],
+  [
+   "søndag"
+  ]
+ ],
+ "ago": [
+  [
+   "i mandags"
+  ],
+  [
+   "i tirsdags"
+  ],
+  [
+   "i onsdags"
+  ],
+  [
+   "i torsdags"
+  ],
+  [
+   "i fredags"
+  ],
+  [
+   "i lørdags"
+  ],
+  [
+   "i søndags"
+  ]
+ ],
+ "months": [
+  "januar",
+  "februar",
+  "marts",
+  "april",
+  "maj",
+  "juni",
+  "juli",
+  "august",
+  "september",
+  "oktober",
+  "november",
+  "december"
+ ],
+ "from": [
+  "fra",
+  "på",
+  "af"
+ ],
+ "small": [
+  "den",
+  "d"
+ ],
+ "first": [
+  "gårsdagens"
+ ]
+}
