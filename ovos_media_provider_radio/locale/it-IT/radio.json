@@ -1,0 +1,15 @@
+{
+ "in": [
+  "nella",
+  "nello",
+  "nel",
+  "in",
+  "sulla",
+  "su"
+ ],
+ "on_now": "Ora: {what}",
+ "no_browser": "Un browser non può leggere i programmi di questa fonte. Le stazioni suonano, ma per i programmi serve un Emkay Home.",
+ "own": "Aggiunta da te",
+ "programmes": "con i programmi",
+ "chosen": "scelta"
+}

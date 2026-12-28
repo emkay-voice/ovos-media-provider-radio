@@ -1,0 +1,89 @@
+# The bus messages this repo sends and hears – read by the Emkay technical manual
+# (emkay.ai/technical-manual), format: github.com/emkay-voice/design/blob/main/guide/bus.md
+
+emits:
+  ovos.common_play.play:
+    when: a station is chosen in the control panel – to the media player
+  ovos.radio.changed:
+    when: there are other stations than before, or other settings – ovos-skill-radio learns the names, and asks for the programmes
+  ovos.radio.now:
+    when: the control panel shows the stations and ovos-skill-radio is here – asks it what is on them
+  ovos.radio.rooms.get:
+    when: it starts – asks ovos-skill-radio, if there is one, for the rooms
+  ovos.local_only.status:
+    when: it starts – asks whether the device keeps to itself
+listens:
+  ovos.radio.rooms:
+    does: 'ovos-skill-radio is here: it knows which rooms have a speaker, so "play P1 in the living room" is found'
+    data:
+      rooms: their names
+      player: whether the media player here can play in a room (house-room)
+  ovos.radio.now.response:
+    does: gets what is on now, for the page in the control panel
+  ovos.pip.install.complete:
+    does: loads new radio providers. The same when one is gone
+  ovos.radio.stations:
+    does: 'control panel: the user''s stations and what is on now'
+    group: read
+    reply: '{items: [{id, name, sender, now, plays, own, given}]}'
+  ovos.radio.play:
+    does: 'control panel: plays a station, through the media player'
+    group: control
+    data:
+      id: provider/station
+    reply: '{playing} or {error}'
+  ovos.radio.station.turn:
+    does: 'control panel: takes a provider''s station out of the user''s, or puts it back'
+    group: admin
+    data:
+      id: provider/station
+    reply: '{on}'
+  ovos.radio.providers:
+    does: 'control panel: the providers installed, and the terms of those not turned on yet'
+    group: read
+    reply: '{items: [{id, name, about, on, ask, can}]}'
+  ovos.radio.provider.turn:
+    does: 'control panel: turns a provider on or off. For one with terms, on means the user has read them'
+    group: admin
+    data:
+      id: the provider
+    reply: '{on}'
+  ovos.radio.search:
+    does: 'control panel: looks for stations by name, in the providers'' and at radio-browser.info; those with programmes come first'
+    group: admin
+    data:
+      search: at least two letters
+    reply: '{items: [{id, name, more, can}]} or {error}'
+  ovos.radio.suggestions:
+    does: 'control panel: at most six stations that the providers turned on can lend programmes to, and that aren''t added yet'
+    group: read
+    reply: '{items: [{id, name, more, can}]}'
+  ovos.radio.station.add:
+    does: 'control panel: adds a station the search or a suggestion showed. One a provider only knows the name of is looked up at radio-browser.info, in the provider''s countries'
+    group: admin
+    data:
+      id: as in the answer to ovos.radio.search or ovos.radio.suggestions
+    reply: '{added} or {error}'
+  ovos.radio.own.add:
+    does: 'control panel: adds a stream, or a list of them'
+    group: admin
+    data:
+      name: what the user calls it
+      link: its address
+    reply: '{added} or {error}'
+  ovos.radio.own.remove:
+    does: 'control panel: removes one of the user''s own'
+    group: admin
+    data:
+      id: the station
+    reply: '{removed}'
+  ovos.radio.settings:
+    does: 'control panel: the address of the user''s own guide'
+    group: admin
+    reply: '{xmltv}'
+  ovos.radio.settings.save:
+    does: 'control panel: saves it'
+    group: admin
+    data:
+      xmltv: https address of an XMLTV file, or empty
+    reply: '{saved} or {error}'

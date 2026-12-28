@@ -1,0 +1,17 @@
+{
+ "in": [
+  "dans la",
+  "dans le",
+  "dans",
+  "sur la",
+  "sur le",
+  "sur",
+  "à la",
+  "au"
+ ],
+ "on_now": "Maintenant : {what}",
+ "no_browser": "Un navigateur ne peut pas lire les programmes de cette source. Les stations jouent, mais les programmes nécessitent un Emkay Home.",
+ "own": "Ajoutée par toi",
+ "programmes": "avec programmes",
+ "chosen": "choisie"
+}

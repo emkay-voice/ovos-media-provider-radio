@@ -1,0 +1,13 @@
+{
+ "in": [
+  "in the",
+  "on the",
+  "in",
+  "on"
+ ],
+ "on_now": "Now: {what}",
+ "no_browser": "A browser can't read this source's programmes. The stations play, but the programmes need an Emkay Home.",
+ "own": "Added by you",
+ "programmes": "with programmes",
+ "chosen": "chosen"
+}

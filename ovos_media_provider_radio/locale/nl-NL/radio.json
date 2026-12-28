@@ -1,0 +1,14 @@
+{
+ "in": [
+  "in de",
+  "in het",
+  "op de",
+  "in",
+  "op"
+ ],
+ "on_now": "Nu: {what}",
+ "no_browser": "Een browser kan de programma's van deze bron niet lezen. De zenders spelen, maar voor de programma's is een Emkay Home nodig.",
+ "own": "Door jou toegevoegd",
+ "programmes": "met programma",
+ "chosen": "gekozen"
+}

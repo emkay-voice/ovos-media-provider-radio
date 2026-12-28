@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-media-provider-radio"
+version = "0.1.0a1"
+description = "\"Play P1\": radio stations by their name, for OpenVoiceOS' media player. The stations come from small providers, one for each source, and from you. Made for Emkay, works on any OpenVoiceOS"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "emkay-voice"}]
+maintainers = [{name = "Andreas Lorensen"}]
+requires-python = ">=3.10"
+keywords = ["ovos", "openvoiceos", "plugin", "media-provider", "ocp", "radio", "internet radio", "emkay"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Sound/Audio :: Players",
+]
+dependencies = [
+    "ovos-plugin-manager>=2.8.0a1",
+    "ovos-bus-client>=0.0.8",
+    "ovos-config>=0.0.12",
+    "ovos-utils>=0.0.38",
+    "ovos-spec-tools",
+    "ovos-broadcast-guide>=0.1.0a2",
+    "mediavocab>=1.3.0a3",
+    "requests",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/emkay-voice/ovos-media-provider-radio"
+Issues = "https://github.com/emkay-voice/ovos-media-provider-radio/issues"
+Emkay = "https://github.com/emkay-voice/emkay"
+Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-media-provider-radio/main/icon.png"
+
+[project.entry-points."opm.media.provider"]
+radio = "ovos_media_provider_radio:RadioMediaProvider"
+radio-recordings = "ovos_media_provider_radio:RecordingsMediaProvider"
+
+[tool.setuptools]
+packages = ["ovos_media_provider_radio"]
+
+[tool.setuptools.package-data]
+ovos_media_provider_radio = ["locale/**/*", "*.json", "*.svg"]

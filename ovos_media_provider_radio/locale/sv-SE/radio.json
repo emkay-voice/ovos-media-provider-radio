@@ -1,0 +1,15 @@
+{
+ "in": [
+  "inne i",
+  "ute i",
+  "uppe i",
+  "nere i",
+  "i",
+  "på"
+ ],
+ "on_now": "Nu: {what}",
+ "no_browser": "En webbläsare kan inte läsa programmet hos den här källan. Stationerna spelar, men programmet kräver ett Emkay Home.",
+ "own": "Tillagd av dig",
+ "programmes": "med tablå",
+ "chosen": "vald"
+}

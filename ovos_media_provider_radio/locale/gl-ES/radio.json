@@ -1,0 +1,12 @@
+{
+ "in": [
+  "na",
+  "no",
+  "en"
+ ],
+ "on_now": "Agora: {what}",
+ "no_browser": "Un navegador non pode ler a programación desta fonte. As emisoras soan, pero a programación necesita un Emkay Home.",
+ "own": "Engadida por ti",
+ "programmes": "con programación",
+ "chosen": "elixida"
+}
