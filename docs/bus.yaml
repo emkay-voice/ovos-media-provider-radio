@@ -29,6 +29,14 @@ listens:
     does: gets what is on now, for the page in the control panel
   ovos.pip.install.complete:
     does: loads new radio providers. The same when one is gone
+  ovos.pip.uninstall.complete:
+    does: a provider may be gone – finds out which are there
+  ovos.skills.install.complete:
+    does: a skill came, maybe with a provider – finds out which are there
+  mycroft.skills.install.complete:
+    does: the same, under its older name
+  ovos.local_only.changed:
+    does: 'the device keeps to itself, or no longer: then nothing is fetched from outside, or it is again'
   ovos.radio.stations:
     does: 'control panel: the user''s stations and what is on now'
     group: read
